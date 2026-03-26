@@ -4,7 +4,7 @@
 
 An AI-powered resume builder with live preview, 3 professional templates, resume score meter, rotating AI suggestions, and one-click PDF export.
 
-**🔗 Live Demo:** [coming soon](#)
+**🔗 Live Demo:** [airesumebuilderbyaman.netlify.app](https://airesumebuilderbyaman.netlify.app/)
 **📁 GitHub:** [github.com/nullcoderxxi/ai-resume-builder](https://github.com/nullcoderxxi/ai-resume-builder)
 
 ---
